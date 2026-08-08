@@ -29,11 +29,9 @@ I enjoy exploring different areas of software engineering, from backend architec
 
 - Go
 - Modern C++
-- OpenGL
+- Vulkan
 - System Design
 - AWS
-- Rust
-
 ---
 
 ## 📫 Connect With Me
