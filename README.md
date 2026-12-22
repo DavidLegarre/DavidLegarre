@@ -31,7 +31,6 @@ I enjoy exploring different areas of software engineering, from backend architec
 - Modern C++
 - Vulkan
 - System Design
-- AWS
 ---
 
 ## 📫 Connect With Me
@@ -41,4 +40,3 @@ I enjoy exploring different areas of software engineering, from backend architec
 ## 📬 Contact
 
 [![](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davidlegarre1@gmail.com)
-[![](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DavidLegarre)
